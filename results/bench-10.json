@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-28T09:32:57.359Z",
+  "backend": "meko-mcp",
+  "note": "Meko datapack ready",
+  "baseline": {
+    "mode": "baseline",
+    "runs": 10,
+    "tokens": 213630,
+    "avgTokens": 21363,
+    "modelCalls": 50,
+    "toolCalls": 50,
+    "sample": "Market: sunscreen serum is a top RedNote category; buyers compare texture and price/ml; imported brands win trust, lose on price. USD 49 ≈ ¥351.82. Title idea: sunscreen→防晒霜, serum→精华 — USD 49 ≈ ¥351.82, imported quality, honest texture review."
+  },
+  "shared": {
+    "mode": "shared",
+    "runs": 10,
+    "tokens": 36514,
+    "avgTokens": 3651,
+    "modelCalls": 50,
+    "toolCalls": 30,
+    "sample": "Market: sunscreen serum is a top RedNote category; buyers compare texture and price/ml; imported brands win trust, lose on price. USD 49 ≈ ¥351.82. Title idea: sunscreen→防晒霜, serum→精华 — USD 49 ≈ ¥351.82, imported quality, honest texture review."
+  },
+  "savedPct": 83
+}

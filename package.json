@@ -1,0 +1,15 @@
+{
+  "description": "Multi-agent China market research team with shared memory (Meko MCP + local fallback). Measures token savings vs no shared memory.",
+  "engines": {
+    "node": ">=20"
+  },
+  "name": "contextcon-china-market-team",
+  "scripts": {
+    "bench": "node src/cli.js --bench 10",
+    "demo": "node src/cli.js --compare",
+    "test": "node --test test/team.test.js"
+  },
+  "type": "module",
+  "version": "0.1.0",
+  "license": "MIT"
+}
